@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "version": "Agent_V2_Optimized",
+    "total": 53,
+    "timestamp": "2026-06-16 15:47:14",
+    "total_execution_time_sec": 1.26,
+    "avg_latency_sec": 0.314,
+    "total_cost_usd": 0.0,
+    "total_tokens_used": 0
+  },
+  "metrics": {
+    "avg_score": 4.788,
+    "hit_rate": 0.962,
+    "mrr": 0.736,
+    "avg_faithfulness": 0.964,
+    "avg_relevancy": 0.95,
+    "agreement_rate": 0.984
+  },
+  "regression": {
+    "v1_avg_score": 3.736,
+    "v2_avg_score": 4.788,
+    "delta_score": 1.052,
+    "decision": "APPROVE"
+  }
+}

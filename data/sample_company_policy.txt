@@ -1,0 +1,66 @@
+# VINUNI CORP - CẨM NANG HƯỚNG DẪN VÀ CHÍNH SÁCH NỘI BỘ
+Mã tài liệu: VN-POL-2026-V1
+Ngày ban hành: 01/01/2026
+
+---
+
+## PHẦN 1: CHÍNH SÁCH BẢO MẬT & TÀI KHOẢN (DOC_SEC_001)
+### 1.1 Quy định về Mật khẩu và Đăng nhập
+Mọi nhân viên của Vinuni Corp phải tuân thủ nghiêm ngặt quy định về an toàn thông tin:
+- Mật khẩu tài khoản Active Directory phải có độ dài tối thiểu là 12 ký tự, bao gồm ít nhất một chữ hoa, một chữ thường, một chữ số và một ký tự đặc biệt (!@#$%).
+- Mật khẩu phải được thay đổi định kỳ mỗi 90 ngày. Hệ thống sẽ tự động gửi thông báo nhắc nhở trước 7 ngày.
+- Không được phép tái sử dụng 5 mật khẩu gần nhất.
+- Tài khoản sẽ bị khóa tạm thời trong 30 phút nếu nhập sai mật khẩu quá 5 lần liên tiếp.
+
+### 1.2 Quy trình Reset Mật khẩu
+Nếu nhân viên quên mật khẩu hoặc tài khoản bị khóa:
+- Bước 1: Truy cập Cổng hỗ trợ IT tự động tại địa chỉ: `https://it-support.vinuni.edu.vn/reset`.
+- Bước 2: Nhập địa chỉ Email nhân viên và mã xác thực OTP gửi qua ứng dụng Authenticator.
+- Bước 3: Thiết lập mật khẩu mới tuân thủ quy định tại mục 1.1.
+- Lưu ý: Trong trường hợp khẩn cấp hoặc mất thiết bị nhận OTP, nhân viên phải gọi điện trực tiếp tới Hotline IT (+84-24-1234-5678) để được xác thực danh tính thủ công qua cuộc gọi video.
+
+---
+
+## PHẦN 2: CHÍNH SÁCH LÀM VIỆC TỪ XA & VPN (DOC_REM_002)
+### 2.1 Hướng dẫn kết nối VPN
+Để truy cập tài nguyên nội bộ khi làm việc từ xa, nhân viên phải sử dụng phần mềm Cisco AnyConnect VPN:
+- Chỉ kết nối qua mạng Internet đã được mã hóa hoặc điểm phát sóng cá nhân bảo mật. Tuyệt đối không kết nối qua Wifi công cộng không có mật khẩu (như tại quán cafe, sân bay).
+- Bắt buộc kích hoạt xác thực 2 lớp (MFA) thông qua Microsoft Authenticator cho mỗi phiên kết nối.
+- Thời gian kết nối tối đa cho mỗi phiên VPN là 10 tiếng liên tục. Sau 10 tiếng, hệ thống sẽ tự động ngắt kết nối và yêu cầu nhân viên đăng nhập lại.
+
+### 2.2 Quy định về Thiết bị cá nhân (BYOD)
+Nhân viên được phép sử dụng laptop cá nhân để làm việc từ xa với điều kiện:
+- Thiết bị phải được cài đặt phần mềm Antivirus bản quyền được IT Corp phê duyệt.
+- Hệ điều hành phải được cập nhật các bản vá bảo mật mới nhất trong vòng 30 ngày gần nhất.
+- Tuyệt đối không lưu trữ dữ liệu khách hàng hoặc mã nguồn dự án trực tiếp trên ổ cứng cá nhân. Mọi thao tác phải thực hiện trên môi trường ảo hóa VDI.
+
+---
+
+## PHẦN 3: CHÍNH SÁCH CHẾ ĐỘ & LỢI ÍCH NHÂN VIÊN (DOC_BEN_003)
+### 3.1 Nghỉ phép thường niên (Annual Leave)
+Vinuni Corp áp dụng chính sách nghỉ phép linh hoạt nhằm đảm bảo sức khỏe và cân bằng cuộc sống cho nhân viên:
+- Nhân viên chính thức được hưởng 15 ngày nghỉ phép năm có hưởng lương đầy đủ cho mỗi năm làm việc.
+- Nhân viên làm việc từ năm thứ 3 trở đi sẽ được cộng thêm 1 ngày phép cho mỗi năm cống hiến tiếp theo (tối đa không quá 20 ngày phép/năm).
+- Phép năm chưa sử dụng hết chỉ được phép chuyển cộng dồn sang năm sau tối đa là 5 ngày, và phải sử dụng trước ngày 31/03 của năm kế tiếp. Sau thời hạn này, số phép dư sẽ tự động hủy bỏ không đền bù bằng tiền mặt.
+
+### 3.2 Chính sách Hoàn trả chi phí công tác (Travel Expenses)
+Quy định chi tiết về việc thanh toán chi phí khi đi công tác:
+- Hạng mục ăn uống cá nhân (Meal Allowance): Chi phí ăn uống tối đa được hoàn trả là $50/ngày cho các chuyến công tác trong nước và $80/ngày cho các chuyến công tác nước ngoài. Yêu cầu phải cung cấp hóa đơn đỏ (VAT) hợp lệ.
+- *Lưu ý đặc biệt (Mâu thuẫn kỹ thuật)*: Đối với các chuyến khảo sát thực địa đặc biệt (Field Trips) được phê duyệt bởi Ban Giám đốc, hạn mức chi phí ăn uống và tiếp khách dã ngoại được nâng lên tối đa là $75/ngày (áp dụng chung cho cả trong và ngoài nước).
+- Chi phí di chuyển bằng Taxi/Grab được thanh toán 100% theo hóa đơn thực tế nhưng không vượt quá $30/ngày nếu không có lý do giải trình hợp lý.
+
+---
+
+## PHẦN 4: THÔNG TIN VÀ CÁC ĐIỂM BIÊN ĐẶC BIỆT (DOC_EDGE_004)
+### 4.1 Quy trình ứng phó khẩn cấp động vật hoang dã
+Khuôn viên văn phòng Vinuni Corp nằm gần khu bảo tồn thiên nhiên. Do đó, trong trường hợp phát hiện động vật hoang dã nguy hiểm (như gấu rừng hoặc rắn độc) xuất hiện trong khuôn viên trường:
+- Không được tự ý tiếp cận, chọc phá hay cho động vật ăn.
+- Lập tức di chuyển vào khu vực tòa nhà an toàn gần nhất và đóng kín các cửa kính.
+- Báo cáo ngay cho Đội Bảo an qua Hotline 115-INTERNAL hoặc số di động khẩn cấp của Trưởng nhóm bảo an (+84-90-999-8888).
+- Tuyệt đối tuân thủ chỉ dẫn của "Sách hướng dẫn an toàn động thực vật hoang dã Vinuni V2.1".
+
+### 4.2 Chính sách bảo hành thiết bị IT cấp phát
+Tất cả máy tính xách tay (MacBook/ThinkPad) do công ty cấp phát đều được hưởng chính sách bảo trì:
+- Thời gian bảo hành tiêu chuẩn là 3 năm kể từ ngày cấp phát.
+- Mọi hư hỏng do lỗi phần cứng nhà sản xuất được khắc phục miễn phí.
+- Trường hợp rơi vỡ, vô nước do lỗi vô ý của người dùng: Công ty hỗ trợ 50% chi phí sửa chữa lần đầu tiên. Từ lần thứ hai, nhân viên phải tự chi trả 100% chi phí dựa trên báo giá của trung tâm bảo hành ủy quyền.
